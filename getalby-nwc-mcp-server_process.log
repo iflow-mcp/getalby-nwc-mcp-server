@@ -1,0 +1,9 @@
+[2025-12-15] [START] 开始处理项目: nwc-mcp-server
+[2025-12-15] [INFO] 项目地址: https://github.com/getalby/nwc-mcp-server
+[2025-12-15] [INFO] Fork地址: https://github.com/iflow-mcp/getalby-nwc-mcp-server
+[2025-12-15] [INFO] 本地路径: /Users/hanyepeng/Desktop/Code库/auto-L1-6/auto-mcp-upload/data/getalby-nwc-mcp-server
+[2025-12-15] [INFO] 项目类型: Node.js (TypeScript)
+[2025-12-15] [INFO] 项目描述: MCP server for controlling a Lightning wallet using Nostr Wallet Connect
+[2025-12-15] [INFO] 当前版本: 1.2.0
+[2025-12-15] [INFO] 支持协议: STDIO, HTTP, SSE
+[2025-12-15] [SUCCESS] 项目结构分析完成
